@@ -1,0 +1,5 @@
+streamlit==1.31.0
+numpy==1.26.3
+pandas==2.1.4
+relativedelta==0.1.0
+locale==0.1.0
